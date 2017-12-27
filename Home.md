@@ -1,5 +1,5 @@
-# 実行ファイル名
-postconnect.exe
+# postconnect.exe
+POST送信を行います。
 
 ## コマンド
 ### -input filename
