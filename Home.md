@@ -24,9 +24,9 @@ UTF8-BOM無しのJSON
    "contents":[
       {
          "type":"binary",
-         "name":"upfile"
+         "name":"upfile",
          "path":"./test.xlsx",
-         "filename":"text.xlsx",
+         "filename":"text.xlsx"
       },
       {
          "type":"param",
