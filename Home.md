@@ -6,7 +6,7 @@ POST送信を行います。
 コンフィグファイル名を指定します。
 
 ```bat
-postconnect.exe -input コンフィグファイル名
+postconnect.exe -input config.json
 ```
 
 ## コンフィグファイル
